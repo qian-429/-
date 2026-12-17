@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>把个人博客放上 GitHub Pages：一次轻量发布实验 · 墨码</title>
+  <meta name="description" content="我想做一个不太像模板的博客：有一点古意，有一点技术感，剩下的尽量安静。">
+  <meta name="author" content="钱兆杰">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#07100e">
+  <link rel="canonical" href="https://qian-429.github.io/-/posts/github-pages.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="墨码">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="把个人博客放上 GitHub Pages：一次轻量发布实验 · 墨码">
+  <meta property="og:description" content="我想做一个不太像模板的博客：有一点古意，有一点技术感，剩下的尽量安静。">
+  <meta property="og:url" content="https://qian-429.github.io/-/posts/github-pages.html">
+  <meta property="og:image" content="https://qian-429.github.io/-/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="把个人博客放上 GitHub Pages：一次轻量发布实验 · 墨码">
+  <meta name="twitter:description" content="我想做一个不太像模板的博客：有一点古意，有一点技术感，剩下的尽量安静。">
+  <meta name="twitter:image" content="https://qian-429.github.io/-/assets/og-cover.png">
+  <link rel="icon" href="../assets/favicon.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(location.search);
+        var query = params.get("theme");
+        var stored = localStorage.getItem("moke-theme");
+        var theme = (query === "light" || query === "dark") ? query : stored;
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/style.css">
+  <meta property="article:published_time" content="2026-12-17">
+  <meta property="article:author" content="钱兆杰">
+  <meta property="article:section" content="随笔">
+  <meta property="article:tag" content="博客"><meta property="article:tag" content="GitHub Pages"><meta property="article:tag" content="前端">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "把个人博客放上 GitHub Pages：一次轻量发布实验", "description": "我想做一个不太像模板的博客：有一点古意，有一点技术感，剩下的尽量安静。", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "钱兆杰", "url": "https://github.com/qian-429"}, "publisher": {"@type": "Person", "name": "钱兆杰"}, "image": "https://qian-429.github.io/-/assets/og-cover.png", "url": "https://qian-429.github.io/-/posts/github-pages.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://qian-429.github.io/-/posts/github-pages.html"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="墨码 首页">
+        <span class="brand-seal" aria-hidden="true">墨</span>
+        <span class="brand-text"><strong>墨码</strong><small>INK &amp; CODE</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../posts.html" aria-current="page">文章</a>
+        <a href="../index.html#notes">手记</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换为宣纸主题" aria-pressed="false" title="切换为宣纸主题">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span class="theme-label">夜</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+    <article class="article-shell">
+      <header class="article-head reveal">
+        <p class="eyebrow">随笔 <span>/</span> 2026.12.17</p>
+        <h1>把个人博客放上 GitHub Pages：一次轻量发布实验</h1>
+        <p class="article-deck">没有框架，没有构建步骤，只有 HTML、CSS 和一点点 JavaScript，以及一个可以慢慢长大的个人角落。</p>
+        <div class="article-meta">
+          <span>5 min</span>
+          <span>QIAN Zhaojie</span>
+          <div class="post-tags"><span>博客</span><span>GitHub Pages</span><span>前端</span></div>
+        </div>
+      </header>
+      <div class="article-cover post-visual v-pages" data-char="页" aria-hidden="true"><span class="visual-meta">随笔 / 2026.12.17</span></div>
+      <div class="article-body">
+
+<p>个人博客有很多种做法：用现成的博客框架，用笔记软件导出，或者干脆把内容放进一个 Notion 页面。最后我选了最朴素的一种：手写 HTML、CSS 和一点点 JavaScript，放到 GitHub Pages 上。</p>
+
+<h2>风格：科技、古风、简约</h2>
+<p>科技感来自网格、星图、等宽字体和冷色的光；古风来自衬线字、印章、竖排短句和旧金的线条；简约则要求我克制：不堆组件，不加弹窗，不用太多颜色。于是有了这个叫“墨码”的站点：深墨绿的底色，像一张被夜色浸过的纸；玉青色的强调色，像屏幕上的微光；朱砂色的印章，提醒自己这终究是一个人的手记。</p>
+<p>站点默认是“夜”主题，也可以切成“纸”主题。切换按钮放在右上角，标签只有两个字：夜、纸。打开“纸”主题，背景变成暖白，正文变成墨色，整个页面像从屏幕落回纸上。</p>
+
+<h2>结构：不用构建步骤</h2>
+<pre><code>index.html
+posts.html
+about.html
+posts/
+css/style.css
+js/main.js
+assets/</code></pre>
+<p>首页是入口，文章页是列表，文章详情放在 <code>posts/</code> 下，关于页说明我是谁、这个站点是什么。没有打包器，没有依赖安装，改完文件直接刷新就能看到结果。对一个小站点来说，这种“看得见”的简单，比“以后可能需要”的扩展性更重要。</p>
+
+<h2>部署：推送到 main</h2>
+<p>GitHub Pages 会从仓库的某个分支直接提供静态文件。把文件推到 <code>main</code> 之后，在仓库的 <strong>Settings → Pages</strong> 里选择 <strong>Deploy from a branch</strong>，分支选 <code>main</code>，目录选 <code>/ (root)</code>。如果站点里没有需要 Jekyll 处理的内容，再加一个空的 <code>.nojekyll</code> 文件，发布路径会更直接。</p>
+<p>页面第一次构建通常需要一两分钟。构建完成后，仓库的 Pages 设置里会给出站点地址，首页、文章页和关于页就都可以访问了。</p>
+
+<h2>更新：慢一点也没关系</h2>
+<p>新增一篇文章，基本上就是三步：在 <code>posts/</code> 下新建一个 HTML 文件；把文章卡片加到首页或文章页；提交并推送。没有数据库，没有后台，也没有“忘记迁移”的风险。内容越多，越能感受到这种轻量结构的好处。</p>
+<p>这个站点不会消失得很快。它只是几张页面、几段样式和一点脚本。只要 HTML 还被执行，它就可以一直读下去。</p>
+
+      </div>
+      <footer class="article-foot">
+        <a class="text-link" href="../posts.html">← 返回文章</a>
+        <span class="eyebrow">END <span>/</span> 随笔</span>
+      </footer>
+
+      <nav class="post-nav" aria-label="文章导航">
+        <a class="post-nav-prev" href="github-cli.html"><span>上一篇</span><strong>命令行里的第一盏灯：GitHub CLI 配置手记</strong></a>
+        <a class="post-nav-next next" href="ev-high-voltage-diagnosis.html"><span>下一篇</span><strong>纯电动汽车高压系统故障诊断：从架构到案例</strong></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand"><span class="brand-seal small" aria-hidden="true">墨</span><span>墨码 · 钱兆杰的个人博客</span></div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="../posts.html">文章</a>
+        <a href="../index.html#notes">手记</a>
+        <a href="../about.html">关于</a>
+        <a href="https://github.com/qian-429" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+      <p class="footer-copy">© 2026 QIAN Zhaojie · Built with GitHub Pages</p>
+    </div>
+  </footer>
+  <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>
